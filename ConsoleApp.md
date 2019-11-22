@@ -28,3 +28,9 @@ Wiring it all up
 When you have the proper dependencies configured, it is pretty easy to write your console app to leverage Dependency Injection for both configuration settings as well as services that themselves depend on configuration settings.
 
 This can best be viewed directly in the code of [`Program.cs`](https://github.com/MikaBerglund/Building-Apps-with-DI/blob/master/ConsoleApp/Program.cs)
+
+
+Disclaimer
+----------
+
+The purpose of the console app is purely to demonstrate how you can use Dependency Injection in a console application and use your own services that depend on other services.
